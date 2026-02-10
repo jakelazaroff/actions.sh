@@ -1,3 +1,5 @@
+# actions.sh v0.1.0
+#
 # ACTIONS.SH is a simple task runner written in pure bash.
 # Copy it into your project for a Github Actions–like task runner — without the lock-in.
 #
